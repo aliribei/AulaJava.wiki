@@ -1,8 +1,8 @@
 # Welcome to the AulaJava wiki!
 
-##  Tipo de dados
+#  Tipo de dados
 
-###  Integer Types /Tipos inteiros
+##  Integer Types /Tipos inteiros
 
 ### **`Byte`**
 Pode armazenar números inteiros de -128 a 127. pode ser usado em vez de outros tipos inteiros para economizar memória quando você tiver certeza de que o valor estará entre -128 e 127:
@@ -29,7 +29,7 @@ long myNum = 15000000000L;
 System.out.println(myNum);
 
 
-###   Tipos de ponto flutuante / Tipos de ponto flutuante
+##  Tipos de ponto flutuante / Tipos de ponto flutuante
 Você deve usar um tipo de ponto flutuante sempre que precisar de um número com um decimal, como 9,99 ou 3,14515.
 
 ### **`Float`**
