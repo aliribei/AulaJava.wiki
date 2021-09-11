@@ -43,3 +43,7 @@ Pode armazenar números fracionários de 1,7e − 308 a 1,7e + 308. Observe que 
 Exemplo :
 double myNum = 19.99d;
 System.out.println(myNum);
+
+### Referências:
+***
+[W3shool](https://www.w3schools.com/java/java_data_types.asp)
