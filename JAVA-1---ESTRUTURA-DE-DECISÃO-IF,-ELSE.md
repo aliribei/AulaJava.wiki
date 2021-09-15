@@ -8,4 +8,4 @@ A estrutura condicional if/else permite ao programa avaliar uma expressão como 
 
 Na linguagem Java o tipo resultante dessa expressão deve ser sempre um boolean, pois diferentemente das demais, o Java não converte null ou inteiros como 0 e 1 para os valores true ou false.
 
-Sintaxe do if/else:
+Sintaxe do if/else:![](https://user-images.githubusercontent.com/90467201/133497932-fce120b2-49bf-4f50-a5f7-d08f846aceb0.png)
