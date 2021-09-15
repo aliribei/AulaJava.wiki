@@ -9,3 +9,13 @@ A estrutura condicional if/else permite ao programa avaliar uma expressão como 
 Na linguagem Java o tipo resultante dessa expressão deve ser sempre um boolean, pois diferentemente das demais, o Java não converte null ou inteiros como 0 e 1 para os valores true ou false.
 
 Sintaxe do if/else:![](https://user-images.githubusercontent.com/90467201/133497932-fce120b2-49bf-4f50-a5f7-d08f846aceb0.png)
+
+## else if
+Complementar ao if/else temos o operador else if. Esse recurso possibilita adicionar uma nova condição à estrutura de decisão para atender a lógica sendo implementada.
+
+Sintaxe do if/else com else if:![](https://user-images.githubusercontent.com/90467201/133498325-4793c2ff-a95e-4650-9607-74b9523213c9.png)
+
+## Operador ternário
+O operador ternário é um recurso para tomada de decisões com objetivo similar ao do if/else, mas que é codificado em apenas uma linha.
+
+Sintaxe do operador ternário:![](https://user-images.githubusercontent.com/90467201/133497932-fce120b2-49bf-4f50-a5f7-d08f846aceb0.png)
