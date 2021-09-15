@@ -19,3 +19,8 @@ Sintaxe do if/else com else if:![](https://user-images.githubusercontent.com/904
 O operador ternário é um recurso para tomada de decisões com objetivo similar ao do if/else, mas que é codificado em apenas uma linha.
 
 Sintaxe do operador ternário:![](https://user-images.githubusercontent.com/90467201/133497932-fce120b2-49bf-4f50-a5f7-d08f846aceb0.png)
+
+
+### Referências:
+***
+[DevMedia](https://www.devmedia.com.br/java-if-else-e-o-operador-ternario/38185)
