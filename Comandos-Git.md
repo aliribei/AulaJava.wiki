@@ -1,2 +1,1 @@
-#  Lista de comandos do git úteis para projeto
-##  Integer Types /Tipos inteiros
+#  Lista de comandos básicos do git úteis para projeto
